@@ -9,7 +9,7 @@ cask "pine" do
   desc "Honest macOS disk cleaner"
   homepage "https://github.com/Samuelpinap/homebrew-pine"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Pine.app"
 end
