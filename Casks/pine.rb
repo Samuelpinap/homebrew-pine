@@ -1,6 +1,6 @@
 cask "pine" do
-  version "0.8.0"
-  sha256 "07c7336774039b9c082abf3705d60ac7406940fcb785ae9c57b91e93ed1e2b2f"
+  version "0.8.1"
+  sha256 "d9fb78858ffe4c2f6db9828452a263f9f6f91651a886666990d1ee81579d94c3"
 
   # DMG is hosted on the public tap repo so the source repo (pinecleaner) can
   # stay private — a Homebrew cask downloads anonymously and needs a public URL.
